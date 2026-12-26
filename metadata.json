@@ -1,0 +1,6 @@
+{
+  "name": "Grandmaster Studio",
+  "description": "GRANDMASTER STUDIO by VOIDQUILL — a private, offline-first Author Operating System with multi-novel writing workshop, Story Vault, deterministic knowledge and literary intelligence, author identity, research/reference libraries, TTS, productivity tracking, SAF ZIP backups, and optional consent-gated AI assistants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
